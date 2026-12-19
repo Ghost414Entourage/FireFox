@@ -526,7 +526,6 @@ user_pref("browser.download.hide_plugins_without_extensions", false);
 user_pref("browser.download.manager.addToRecentDocs", false);
 user_pref("browser.download.panel.shown", true);
 user_pref("media.gmp-gmpopenh264.enabled", false);
-user_pref("media.gmp-manager.url", "");
 user_pref("security.tls.version.min", 3);
 user_pref("security.tls.version.max", 4);
 user_pref("network.notify.IPv6", false);
@@ -695,6 +694,30 @@ user_pref("security.OCSP.enabled", 1);
 user_pref("network.security.ports.banned", "1-442, 444-65535");
 user_pref("network.security.ports.banned.override", "");
 user_pref("remote.experimental.enabled", false);
-user_pref("
-user_pref("
-          
+user_pref("media.gmp-manager.url", "data:text/plain,");
+
+
+// --- Group 49 ---
+user_pref("media.autoplay.enabled", false);
+user_pref("media.block-play-until-visible", true);
+user_pref("media.eme.apiVisible", false);
+user_pref("media.eme.chromium-api.enabled", false);
+user_pref("media.getusermedia.screensharing.allow_on_old_platforms", false);
+user_pref("media.getusermedia.screensharing.allowed_domains", "");
+user_pref("media.gmp-eme-adobe.autoupdate", false);
+user_pref("media.gmp-eme-adobe.visible", false);
+user_pref("media.gmp-gmpopenh264.autoupdate", false);
+user_pref("media.gmp-manager.updateEnabled", false);
+user_pref("media.gmp-manager.url.override", "data:text/plain,");
+user_pref("media.gmp-provider.enabled", false);
+user_pref("media.gmp-widevinecdm.autoupdate", false);
+user_pref("media.gmp-widevinecdm.enabled", false);
+user_pref("media.gmp-widevinecdm.visible", false);
+user_pref("media.gmp.trial-create.enabled", false);
+user_pref("media.media-capabilities.enabled", false);
+user_pref("media.peerconnection.ice.tcp", false);
+user_pref("media.peerconnection.identity.enabled", false);
+user_pref("media.peerconnection.identity.timeout", 1);
+user_pref("media.peerconnection.turn.disable", true);
+user_pref("media.peerconnection.video.enabled", false);
+       
