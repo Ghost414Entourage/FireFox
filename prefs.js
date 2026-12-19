@@ -1,5 +1,3 @@
-// Generated Firefox hardening preferences
-
 // --- Group 1 ---
 user_pref("datareporting.policy.dataSubmissionEnabled", false);
 user_pref("datareporting.healthreport.uploadEnabled", false);
